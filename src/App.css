@@ -1,16 +1,24 @@
-body,html{
-  height: 100%;
+*{
+
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
+}
+body,html{
+  height: auto;
+  width: 100%;
+  min-height: 100%;
+  /* overflow-x: hidden; */
+
 }
 body{
-  margin: 0;
-  height: 100vh;
+  
   font-family: sans-serif;
 
-
   background-image: url("https://mcdn.wallpapersafari.com/medium/55/58/Mt3QVP.gif");
-  background-size: cover;
+  background-size:cover;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
   background-position: center center;
 }
 
@@ -18,17 +26,18 @@ body{
 .container {
   text-align: center;
   padding-top: 40px;
+
 }
 
 .title {
   font-size: 40px;
   font-weight: bold;
   color: rgb(0, 0, 0);
+  margin-bottom: 20px;
 }
 form{
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
   gap: 10px;
 }
@@ -73,6 +82,7 @@ button:hover {
 .card h2{
   color: black;
   text-align: left;
+  
 }
 
 .date {
@@ -92,7 +102,7 @@ button:hover {
   font-size: 5rem;
   color: black;
   font-family: sans-serif;
-  /* font-weight: bold; */
+  font-weight: lighter;
 }
 
 .condition {
