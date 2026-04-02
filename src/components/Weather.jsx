@@ -57,3 +57,26 @@ const Weather = ()=>{
 };
 export default Weather;
 
+
+// axios version 
+
+// import axios from "axios";
+
+// const getWeather = async (e) => {
+//   e.preventDefault();
+//   setLoading(true);
+
+//   try {
+//     const res = await axios.get(
+//       `https://api.weatherapi.com/v1/current.json?key=${key}&q=${inputRef.current.value}&aqi=no`
+//     );
+
+//     setData([res.data, ...data]);
+
+//   } catch (err) {
+//     alert("city not found");
+//   }
+
+//   setLoading(false);
+// };
+

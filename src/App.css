@@ -14,7 +14,6 @@ body,html{
 body{
   
   font-family: sans-serif;
-
   background-image: url("https://mcdn.wallpapersafari.com/medium/55/58/Mt3QVP.gif");
   background-size:cover;
   background-repeat: no-repeat;
@@ -43,7 +42,7 @@ form{
 }
 input {
   padding: 10px;
-  width: 400px;
+  width: 60%;
   border-radius: 10px;
   border: 1px solid #ccc;
   outline: none;
@@ -114,5 +113,49 @@ button:hover {
 .msg {
   color: white;
   margin-top: 20px;
+}
+
+/* Table  */
+
+@media (max-width:768px){
+  input{
+    width: 60%;
+  }
+  .card{
+    padding: 20px;
+    margin: 15px auto;
+    width: 80vw;
+  }
+
+  .row h1{
+    font-size: 4rem;
+  }
+
+  
+
+}
+
+/* Mobile  */
+
+@media (max-width: 480px)
+{
+  .title{
+    font-size: 30px;
+  }
+  input{
+    width:60%;
+    font-size: 14px;
+  }
+  
+  .card{
+    padding: 15px;
+    margin: 10px auto;
+  }
+  .date, .condition{
+    font-size: 14px;
+  }
+    .row h1{
+    font-size: 3rem;
+  }
 }
 
